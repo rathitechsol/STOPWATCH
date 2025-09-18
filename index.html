@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="stopwatch">
+            <div class="display">
+                <div class="time-block">
+                    <span id="hours">00</span>
+                    <span class="label">HOURS</span>
+                </div>
+                <span class="separator">:</span>
+                <div class="time-block">
+                    <span id="minutes">00</span>
+                    <span class="label">MINUTES</span>
+                </div>
+                <span class="separator">:</span>
+                <div class="time-block">
+                    <span id="seconds">00</span>
+                    <span class="label">SECONDS</span>
+                </div>
+                <span class="separator">:</span>
+                <div class="time-block">
+                    <span id="milliseconds">00</span>
+                    <span class="label">MS</span>
+                </div>
+            </div>
+            <div class="controls">
+                <button id="startStop" class="btn start-stop">
+                    <i class="fas fa-play"></i>
+                    <span>START</span>
+                </button>
+                <button id="reset" class="btn reset">
+                    <i class="fas fa-redo"></i>
+                    <span>RESET</span>
+                </button>
+                <button id="flag" class="btn flag">
+                    <i class="fas fa-flag"></i>
+                    <span>FLAG</span>
+                </button>
+            </div>
+            <div id="flags" class="flags-container"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html> 
